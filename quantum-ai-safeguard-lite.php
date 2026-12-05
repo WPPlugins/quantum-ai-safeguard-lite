@@ -3,7 +3,7 @@
  * Plugin Name:       Quantum AI Safeguard Site Hardening
  * Plugin URI:        https://quantum-ai-safeguard.com/start#wordpress
  * Description:       Basic hardening with one click: security headers, hiding version numbers, disabling XML-RPC, blocking user enumeration and an optional security.txt. No external requests and no data collection.
- * Version:           0.2.1
+ * Version:           0.2.2
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Quantum AI Safeguard
@@ -360,12 +360,15 @@ final class Quantum_AI_Safeguard_Lite {
 		echo '</table>';
 		submit_button( __( 'Save Changes', 'quantum-ai-safeguard-lite' ) );
 		echo '</form>';
-		// A plain link on the plugin's own settings page only (no admin notices, no tracking parameters).
+		// Plain links on the plugin's own settings page only (no admin notices, no tracking parameters, nothing is sent).
 		printf(
-			'<div class="card" style="max-width:720px"><h2 class="title">%1$s</h2><p>%2$s</p><p><a href="%3$s" target="_blank" rel="noopener noreferrer">%4$s</a></p></div>',
-			esc_html__( 'Want stronger protection?', 'quantum-ai-safeguard-lite' ),
+			'<div class="card" style="max-width:720px"><h2 class="title">%1$s</h2><p>%2$s</p><p><a class="button button-secondary" href="%3$s" target="_blank" rel="noopener noreferrer">%4$s</a></p><p>%5$s <a href="%6$s" target="_blank" rel="noopener noreferrer">%7$s</a></p></div>',
+			esc_html__( 'Check your site from the outside', 'quantum-ai-safeguard-lite' ),
+			esc_html__( 'See what attackers can see: HTTPS, certificates, security headers and exposed version numbers. Free, no sign-up, about 30 seconds.', 'quantum-ai-safeguard-lite' ),
+			esc_url( 'https://quantum-ai-safeguard.com/check' ),
+			esc_html__( 'Run the free check (opens a new tab)', 'quantum-ai-safeguard-lite' ),
 			esc_html__( 'Website monitoring, emergency response for PHP vulnerabilities and AI-based protection are available from Quantum AI Safeguard.', 'quantum-ai-safeguard-lite' ),
-			esc_url( 'https://quantum-ai-safeguard.com/pricing' ),
+			esc_url( 'https://quantum-ai-safeguard.com/services' ),
 			esc_html__( 'See the services (opens a new tab)', 'quantum-ai-safeguard-lite' )
 		);
 		echo '</div>';

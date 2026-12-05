@@ -4,7 +4,7 @@ Tags: security, security headers, hardening, xml-rpc, user enumeration
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.1
+Stable tag: 0.2.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -28,6 +28,8 @@ What it does:
 Settings are under **Settings > Quantum AI Safeguard**. Each item can be turned on or off.
 
 This plugin does not replace updates. Keep WordPress, themes, plugins and PHP up to date.
+
+To see how your site looks from the outside after activating the plugin, you can run our free check at https://quantum-ai-safeguard.com/check (no sign-up). The settings page links to it; the plugin itself sends nothing.
 
 = Privacy =
 
@@ -63,6 +65,9 @@ Headers are sent by WordPress, so cached pages served by a CDN may need the same
 
 == Changelog ==
 
+= 0.2.2 =
+* Settings page: added a link to the free external check and updated the services link. No change to how the plugin works.
+
 = 0.2.1 =
 * Renamed to Quantum AI Safeguard Site Hardening.
 * Translations are now provided through translate.wordpress.org instead of bundled files.
@@ -75,6 +80,9 @@ Headers are sent by WordPress, so cached pages served by a CDN may need the same
 * First release.
 
 == Upgrade Notice ==
+
+= 0.2.2 =
+Adds a link to a free external check on the settings page. Settings are kept.
 
 = 0.2.1 =
 Settings are kept. The plugin has a new display name; nothing else changes for you.
